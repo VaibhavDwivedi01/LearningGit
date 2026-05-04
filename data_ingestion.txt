@@ -7,3 +7,4 @@ I am fixing the bug.
 Hey hey I am learning git.
 
 I am ingesting big data.
+I am a serious developer.
